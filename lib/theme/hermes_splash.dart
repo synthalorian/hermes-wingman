@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// An animated launch splash screen worthy of Hermes.
 /// Shows the caduceus-winged HW icon with a sweeping glow reveal.
