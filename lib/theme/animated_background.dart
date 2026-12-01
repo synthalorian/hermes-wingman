@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A subtle animated starfield + constellation particle system.
 /// Renders behind all UI to give depth and motion worthy of a god.

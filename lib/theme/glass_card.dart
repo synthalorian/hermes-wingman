@@ -1,5 +1,5 @@
 import 'dart:ui';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'app_theme.dart';
 
 /// A frosted glass card with backdrop blur, subtle border, and optional glow.

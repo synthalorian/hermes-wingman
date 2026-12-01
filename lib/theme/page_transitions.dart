@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Hermes-style page transitions — swift, smooth, godly.
 /// Used in main.dart for all screen swaps.
