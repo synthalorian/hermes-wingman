@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 import 'package:hermes_wingman/services/hermes_api_client.dart';
 import 'package:hermes_wingman/theme/app_theme.dart';
