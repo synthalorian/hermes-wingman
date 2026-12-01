@@ -1,5 +1,5 @@
 import 'dart:io';
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 import 'package:system_tray/system_tray.dart';
 
 /// Manages the system tray icon and menu for Hermes Wingman.

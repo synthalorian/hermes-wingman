@@ -1,4 +1,4 @@
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 class SidebarButton extends StatelessWidget {
   final IconData icon;
   final String label;
